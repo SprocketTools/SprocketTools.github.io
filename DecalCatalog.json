@@ -16738,5 +16738,25 @@
         "ownerid": 201755475388137473,
         "category": "Historical Insignia",
         "type": "decal"
+    },
+    {
+        "name": "war ensign of germany (ic)",
+        "tags": "german, ww2",
+        "strippedname": "war_ensign_of_germany_(ic).png",
+        "approved": "True",
+        "ownername": "wat3rm3l0n5",
+        "ownerid": 937813346512695379,
+        "category": "Flags",
+        "type": "decal"
+    },
+    {
+        "name": "6th armoured division uk",
+        "tags": "british, 6th, armored division",
+        "strippedname": "6th_armoured_division_uk.png",
+        "approved": "True",
+        "ownername": "konigwolfen",
+        "ownerid": 267334999819157506,
+        "category": "Historical Insignia",
+        "type": "decal"
     }
 ]

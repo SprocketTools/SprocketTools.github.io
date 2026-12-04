@@ -3228,5 +3228,55 @@
         "ownerid": 1518590489513955453,
         "category": "Modern",
         "type": "paint"
+    },
+    {
+        "name": "1911 wood checkered grip",
+        "tags": "1911, ww1, ww2, pistol",
+        "strippedname": "1911_wood_checkered_grip.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": 1058666436748386334,
+        "category": "Other",
+        "type": "paint"
+    },
+    {
+        "name": "brushed brass",
+        "tags": "tritium, brass, snake, steel",
+        "strippedname": "brushed_brass.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": 1058666436748386334,
+        "category": "Other",
+        "type": "paint"
+    },
+    {
+        "name": "clean cold steel",
+        "tags": "tritium, brass, snake, steel",
+        "strippedname": "clean_cold_steel.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": 1058666436748386334,
+        "category": "Other",
+        "type": "paint"
+    },
+    {
+        "name": "emissive tritium red",
+        "tags": "tritium, brass, snake, steel",
+        "strippedname": "emissive_tritium_red.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": 1058666436748386334,
+        "category": "Other",
+        "type": "paint"
+    },
+    {
+        "name": "rattlesnake skin",
+        "tags": "tritium, brass, snake, steel",
+        "strippedname": "rattlesnake_skin.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": 1058666436748386334,
+        "category": "Other",
+        "type": "paint"
     }
 ]
