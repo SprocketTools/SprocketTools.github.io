@@ -16758,5 +16758,45 @@
         "ownerid": 267334999819157506,
         "category": "Historical Insignia",
         "type": "decal"
+    },
+    {
+        "name": "latvian land forces logo",
+        "tags": "latvian, land forces",
+        "strippedname": "latvian_land_forces_logo.png",
+        "approved": "True",
+        "ownername": "menadzer_krukz",
+        "ownerid": 1149426725827137546,
+        "category": "Historical Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "us star",
+        "tags": "allied, us, uk, insignia",
+        "strippedname": "us_star.png",
+        "approved": "True",
+        "ownername": "veteran0045",
+        "ownerid": 1400253460825374740,
+        "category": "Historical Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "75 tonnage",
+        "tags": "british, 75, tonnage, tons",
+        "strippedname": "75_tonnage.png",
+        "approved": "True",
+        "ownername": "konigwolfen",
+        "ownerid": 267334999819157506,
+        "category": "Labels",
+        "type": "decal"
+    },
+    {
+        "name": "uk marker damaged",
+        "tags": "british, flash, uk, damaged",
+        "strippedname": "uk_marker_damaged.png",
+        "approved": "True",
+        "ownername": "konigwolfen",
+        "ownerid": 267334999819157506,
+        "category": "Historical Insignia",
+        "type": "decal"
     }
 ]
