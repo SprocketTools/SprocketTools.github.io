@@ -16828,5 +16828,45 @@
         "ownerid": 1058790920079822958,
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "a green shield",
+        "tags": "green, shield, sprocket, logo",
+        "strippedname": "a_green_shield.png",
+        "approved": "Pending",
+        "ownername": "thewonderwaffle",
+        "ownerid": 712509599135301673,
+        "category": "Fictional Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "a green logo thing",
+        "tags": "green, shield, sprocket, logo",
+        "strippedname": "a_green_logo_thing.png",
+        "approved": "Pending",
+        "ownername": "thewonderwaffle",
+        "ownerid": 712509599135301673,
+        "category": "Fictional Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "another green shield thing",
+        "tags": "green, shield, sprocket, logo",
+        "strippedname": "another_green_shield_thing.png",
+        "approved": "True",
+        "ownername": "thewonderwaffle",
+        "ownerid": 712509599135301673,
+        "category": "Fictional Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "aeranian armed forces",
+        "tags": "aerania, army",
+        "strippedname": "aeranian_armed_forces.png",
+        "approved": "True",
+        "ownername": "valer25",
+        "ownerid": 1349136271695679582,
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
