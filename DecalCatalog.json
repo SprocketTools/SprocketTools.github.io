@@ -16798,5 +16798,35 @@
         "ownerid": 267334999819157506,
         "category": "Historical Insignia",
         "type": "decal"
+    },
+    {
+        "name": "rochambeau",
+        "tags": "french, nameplate",
+        "strippedname": "rochambeau.png",
+        "approved": "True",
+        "ownername": "zavala._.",
+        "ownerid": 474677838859993089,
+        "category": "Fictional Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "conqueror",
+        "tags": "british, conqueror, heavy",
+        "strippedname": "conqueror.png",
+        "approved": "True",
+        "ownername": "konigwolfen",
+        "ownerid": 267334999819157506,
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "rif flag",
+        "tags": ".",
+        "strippedname": "rif_flag.png",
+        "approved": "True",
+        "ownername": "cptmidsheep",
+        "ownerid": 1058790920079822958,
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
