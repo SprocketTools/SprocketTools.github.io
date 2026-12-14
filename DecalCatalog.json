@@ -16898,5 +16898,15 @@
         "ownerid": 1058666436748386334,
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "a.r.c public eye insignia",
+        "tags": "ARC, Arctic, CI, Public",
+        "strippedname": "a.r.c_public_eye_insignia.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": 1058666436748386334,
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
