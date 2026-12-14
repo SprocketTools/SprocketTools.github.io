@@ -16868,5 +16868,15 @@
         "ownerid": 1349136271695679582,
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "us star 2",
+        "tags": "us, allied, star",
+        "strippedname": "us_star_2.png",
+        "approved": "True",
+        "ownername": "veteran0045",
+        "ownerid": 1400253460825374740,
+        "category": "Historical Insignia",
+        "type": "decal"
     }
 ]
