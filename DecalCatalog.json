@@ -16888,5 +16888,15 @@
         "ownerid": 1058666436748386334,
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "a.r.c division insignia",
+        "tags": "A.R.C, Arctic, CI",
+        "strippedname": "a.r.c_division_insignia.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": 1058666436748386334,
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
