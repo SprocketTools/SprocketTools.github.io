@@ -16988,5 +16988,15 @@
         "ownerid": 1022554155191107654,
         "category": "Inscriptions",
         "type": "decal"
+    },
+    {
+        "name": "soviet guards tank division insignia",
+        "tags": "soviet, red army, guards",
+        "strippedname": "soviet_guards_tank_division_insignia.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Historical Insignia",
+        "type": "decal"
     }
 ]
