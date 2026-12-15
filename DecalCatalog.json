@@ -16908,5 +16908,15 @@
         "ownerid": 1058666436748386334,
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "revontutlet weathered",
+        "tags": "revontulet, gup, finland",
+        "strippedname": "revontutlet_weathered.png",
+        "approved": "True",
+        "ownername": "valer25",
+        "ownerid": 1349136271695679582,
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
