@@ -16978,5 +16978,15 @@
         "ownerid": 1022554155191107654,
         "category": "Historical Insignia",
         "type": "decal"
+    },
+    {
+        "name": "usque ad finem",
+        "tags": "latin, inscription",
+        "strippedname": "usque_ad_finem.png",
+        "approved": "True",
+        "ownername": "randomitaliano",
+        "ownerid": 1022554155191107654,
+        "category": "Inscriptions",
+        "type": "decal"
     }
 ]
