@@ -17018,5 +17018,15 @@
         "ownerid": 868574011746050139,
         "category": "Textures",
         "type": "decal"
+    },
+    {
+        "name": "gray",
+        "tags": "dark, black, gray, color",
+        "strippedname": "gray.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
     }
 ]
