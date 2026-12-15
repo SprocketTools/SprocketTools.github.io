@@ -16958,5 +16958,25 @@
         "ownerid": 1574033141750964308,
         "category": "Basic Shapes",
         "type": "decal"
+    },
+    {
+        "name": "kingdom of italy weathered",
+        "tags": "italian, flag, weathered",
+        "strippedname": "kingdom_of_italy_weathered.png",
+        "approved": "True",
+        "ownername": "randomitaliano",
+        "ownerid": 1022554155191107654,
+        "category": "Historical Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "regio esercito plate",
+        "tags": "italian, flag, weathered",
+        "strippedname": "regio_esercito_plate.png",
+        "approved": "True",
+        "ownername": "randomitaliano",
+        "ownerid": 1022554155191107654,
+        "category": "Historical Insignia",
+        "type": "decal"
     }
 ]
