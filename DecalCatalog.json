@@ -17058,5 +17058,65 @@
         "ownerid": 868574011746050139,
         "category": "Optics",
         "type": "decal"
+    },
+    {
+        "name": "black dust fade",
+        "tags": "dust, dirt, grime, soot",
+        "strippedname": "black_dust_fade.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
+    },
+    {
+        "name": "brown dirt fade",
+        "tags": "dust, dirt, grime, soot",
+        "strippedname": "brown_dirt_fade.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
+    },
+    {
+        "name": "brown dirt specks",
+        "tags": "dust, dirt, grime, soot",
+        "strippedname": "brown_dirt_specks.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
+    },
+    {
+        "name": "brown caked mud",
+        "tags": "dust, dirt, grime, soot",
+        "strippedname": "brown_caked_mud.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
+    },
+    {
+        "name": "red brown caked mud",
+        "tags": "dust, dirt, grime, soot",
+        "strippedname": "red_brown_caked_mud.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
+    },
+    {
+        "name": "brown dust specks",
+        "tags": "dust, dirt, grime, soot",
+        "strippedname": "brown_dust_specks.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
     }
 ]
