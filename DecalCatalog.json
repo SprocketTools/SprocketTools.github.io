@@ -17168,5 +17168,15 @@
         "ownerid": 868574011746050139,
         "category": "Textures",
         "type": "decal"
+    },
+    {
+        "name": "brown dirt caked specs",
+        "tags": "brown dirt caked specs",
+        "strippedname": "brown_dirt_caked_specs.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Weathering",
+        "type": "decal"
     }
 ]
