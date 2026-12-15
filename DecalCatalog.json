@@ -16948,5 +16948,15 @@
         "ownerid": 1574033141750964308,
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "blue circle",
+        "tags": "colour, circle",
+        "strippedname": "blue_circle.png",
+        "approved": "True",
+        "ownername": "burrman_m8m8",
+        "ownerid": 1574033141750964308,
+        "category": "Basic Shapes",
+        "type": "decal"
     }
 ]
