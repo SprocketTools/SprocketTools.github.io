@@ -17028,5 +17028,15 @@
         "ownerid": 868574011746050139,
         "category": "Textures",
         "type": "decal"
+    },
+    {
+        "name": "black rectangle plain",
+        "tags": "black, color, plain",
+        "strippedname": "black_rectangle_plain.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Miscellaneous",
+        "type": "decal"
     }
 ]
