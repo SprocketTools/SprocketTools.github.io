@@ -17118,5 +17118,45 @@
         "ownerid": 868574011746050139,
         "category": "Textures",
         "type": "decal"
+    },
+    {
+        "name": "model number 460812",
+        "tags": "russian, soviet, number, slogan",
+        "strippedname": "model_number_460812.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "do not touch",
+        "tags": "russian, soviet, number, slogan",
+        "strippedname": "do_not_touch.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "448",
+        "tags": "russian, soviet, number, slogan",
+        "strippedname": "448.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "for the motherland!",
+        "tags": "russian, soviet, number, slogan",
+        "strippedname": "for_the_motherland!.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Inscriptions",
+        "type": "decal"
     }
 ]
