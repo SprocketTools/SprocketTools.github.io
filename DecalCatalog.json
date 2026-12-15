@@ -17038,5 +17038,25 @@
         "ownerid": 868574011746050139,
         "category": "Miscellaneous",
         "type": "decal"
+    },
+    {
+        "name": "frosted glass rectangle",
+        "tags": "frosted, glass, optic",
+        "strippedname": "frosted_glass_rectangle.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Optics",
+        "type": "decal"
+    },
+    {
+        "name": "frosted glass circle",
+        "tags": "frosted, glass, optic",
+        "strippedname": "frosted_glass_circle.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Optics",
+        "type": "decal"
     }
 ]
