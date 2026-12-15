@@ -16998,5 +16998,25 @@
         "ownerid": 868574011746050139,
         "category": "Historical Insignia",
         "type": "decal"
+    },
+    {
+        "name": "dark wood",
+        "tags": "wood, dark, brown",
+        "strippedname": "dark_wood.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
+    },
+    {
+        "name": "dark wood highlights",
+        "tags": "wood, dark, brown",
+        "strippedname": "dark_wood_highlights.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
     }
 ]
