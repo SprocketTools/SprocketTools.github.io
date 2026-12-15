@@ -17158,5 +17158,15 @@
         "ownerid": 868574011746050139,
         "category": "Inscriptions",
         "type": "decal"
+    },
+    {
+        "name": "black chipped metal fade",
+        "tags": "metal, flakes, specs, fade",
+        "strippedname": "black_chipped_metal_fade.png",
+        "approved": "True",
+        "ownername": "nullstrand",
+        "ownerid": 868574011746050139,
+        "category": "Textures",
+        "type": "decal"
     }
 ]
