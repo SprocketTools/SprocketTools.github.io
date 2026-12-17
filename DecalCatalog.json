@@ -17178,5 +17178,15 @@
         "ownerid": 868574011746050139,
         "category": "Weathering",
         "type": "decal"
+    },
+    {
+        "name": "candyland stars",
+        "tags": "candy",
+        "strippedname": "candyland_stars.png",
+        "approved": "True",
+        "ownername": "burrman_m8m8",
+        "ownerid": 1574033141750964308,
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
