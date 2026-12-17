@@ -3278,5 +3278,15 @@
         "ownerid": 1058666436748386334,
         "category": "Other",
         "type": "paint"
+    },
+    {
+        "name": "tricolor spraypaint",
+        "tags": "tricolor, spraypaint",
+        "strippedname": "tricolor_spraypaint.png",
+        "approved": "True",
+        "ownername": "botstowo",
+        "ownerid": 191691254466084865,
+        "category": "Fictional",
+        "type": "paint"
     }
 ]
