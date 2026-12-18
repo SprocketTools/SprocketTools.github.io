@@ -3288,5 +3288,15 @@
         "ownerid": 191691254466084865,
         "category": "Fictional",
         "type": "paint"
+    },
+    {
+        "name": "ral 7021",
+        "tags": "German, Panzer, Gray, Grey",
+        "strippedname": "ral_7021.png",
+        "approved": "True",
+        "ownername": "lexy0096",
+        "ownerid": 1138852789263552553,
+        "category": "WWII",
+        "type": "paint"
     }
 ]
