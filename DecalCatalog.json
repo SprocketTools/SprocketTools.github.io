@@ -17198,5 +17198,15 @@
         "ownerid": 338990901546450955,
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "ww2 barrel camo",
+        "tags": "camo, barrel",
+        "strippedname": "ww2_barrel_camo.png",
+        "approved": "True",
+        "ownername": "botstowo",
+        "ownerid": 191691254466084865,
+        "category": "Historical Insignia",
+        "type": "decal"
     }
 ]
