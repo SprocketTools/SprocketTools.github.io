@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Decals - SprocketTools</title>
+    <link rel="icon" type="image/x-icon" href="SprocketToolsLogo.png">
+    <link rel="stylesheet" href="stylesV3.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <div class="navbar titlenavbar">
+        <img src="SprocketToolsLogo.png"/>
+        <a href="index.html">Home</a>
+        <a href="DecalCatalog.html">Decal Catalog</a>
+        <a class="active" href="MyDecals.html">My Decals</a>
+    </div>
+
+    <div class="container">
+        <h1>Manage My Decals</h1>
+        <p id="botStatus">Bot Status: Log in to check...</p>
+
+        <div id="authArea">
+            <button id="loginBtn" onclick="signInWithDiscord()">Login with Discord</button>
+            <button id="logoutBtn" onclick="signOut()" style="display:none;">Logout</button>
+            <p id="userInfo"></p>
+        </div>
+
+        <hr>
+
+        <div id="decalsSection" style="display:none;">
+            <h2>Your Uploaded Decals</h2>
+            <ul class="catalog" id="myDecalsGrid"></ul>
+
+            <h2>Recent Edit Requests</h2>
+            <div id="queueStatus"></div>
+        </div>
+    </div>
+
+    <script>
+        const SUPABASE_URL = "https://xsryskqmspsftjkmawhb.supabase.co";
+        const SUPABASE_ANON_KEY = "sb_publishable_HxzKvRjusV3BDnDbDRhPqw_6cQzJL0c";
+        const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        let currentDiscordId = null;
+
+        async function signInWithDiscord() {
+            const { error } = await sb.auth.signInWithOAuth({
+                provider: "discord",
+                options: { redirectTo: window.location.origin + window.location.pathname }
+            });
+            if (error) console.error("Login error:", error);
+        }
+
+        async function signOut() {
+            await sb.auth.signOut();
+            window.location.reload();
+        }
+
+        async function init() {
+            const { data: { session } } = await sb.auth.getSession();
+            if (!session) return;
+
+            const user = session.user;
+            currentDiscordId = user.user_metadata.provider_id;
+            const username = user.user_metadata.full_name || user.user_metadata.name || "Discord User";
+
+            document.getElementById("loginBtn").style.display = "none";
+            document.getElementById("logoutBtn").style.display = "inline-block";
+            document.getElementById("userInfo").textContent = `Logged in as ${username} (ID: ${currentDiscordId})`;
+            document.getElementById("decalsSection").style.display = "block";
+
+            loadBotStatus();
+            loadMyDecals();
+            loadMyQueue();
+        }
+
+        async function loadBotStatus() {
+            const { data, error } = await sb.from("bot_status").select("*").eq("id", 1).single();
+            if (error || !data) {
+                document.getElementById("botStatus").textContent = "Bot Status: Unavailable";
+                return;
+            }
+            const last = new Date(data.last_heartbeat);
+            const secondsAgo = Math.round((Date.now() - last.getTime()) / 1000);
+            const online = secondsAgo < 180;
+            document.getElementById("botStatus").textContent =
+                `Bot Status: ${online ? "Online" : "Offline / Delayed"} (last seen ${secondsAgo}s ago)`;
+        }
+
+        async function loadMyDecals() {
+            const res = await fetch("DecalCatalog.json");
+            const allDecals = await res.json();
+            const mine = allDecals.filter(d => String(d.ownerid) === String(currentDiscordId));
+
+            const grid = document.getElementById("myDecalsGrid");
+            if (mine.length === 0) {
+                grid.innerHTML = "<li><h3>No decals found for your Discord ID.</h3></li>";
+                return;
+            }
+
+            grid.innerHTML = mine.map(item => `
+                <li style="padding: 10px;">
+                    <img src="imgbin/${item.strippedname}" alt="${item.name}" style="max-width: 150px;"/>
+                    <h3>${item.name}</h3>
+                    <p>Category: ${item.category} | Tags: ${item.tags || "none"}</p>
+                    <button onclick="queueEdit('${item.strippedname}', 'rename')">Rename</button>
+                    <button onclick="queueEdit('${item.strippedname}', 'retag')">Edit Tags</button>
+                    <button onclick="queueEdit('${item.strippedname}', 'delete')">Delete</button>
+                </li>
+            `).join("");
+        }
+
+        async function queueEdit(strippedname, action) {
+            let new_value = null;
+            if (action === "rename") {
+                new_value = prompt(`Enter new name for ${strippedname} (max 32 chars):`);
+                if (!new_value) return;
+            } else if (action === "retag") {
+                new_value = prompt(`Enter new comma-separated tags for ${strippedname}:`);
+                if (new_value === null) return;
+            } else if (action === "delete") {
+                if (!confirm(`Queue deletion of ${strippedname}?`)) return;
+            }
+
+            const { error } = await sb.from("decal_edit_queue").insert({
+                strippedname,
+                action,
+                new_value,
+                requested_by: String(currentDiscordId)
+            });
+
+            if (error) {
+                alert("Failed to queue edit: " + error.message);
+            } else {
+                alert(`Queued '${action}' for ${strippedname}! The bot will process it shortly.`);
+                loadMyQueue();
+            }
+        }
+
+        async function loadMyQueue() {
+            const { data, error } = await sb
+                .from("decal_edit_queue")
+                .select("*")
+                .order("created_at", { ascending: false })
+                .limit(10);
+
+            if (error || !data || data.length === 0) {
+                document.getElementById("queueStatus").innerHTML = "<p>No recent requests.</p>";
+                return;
+            }
+
+            document.getElementById("queueStatus").innerHTML = data.map(r => `
+                <p><strong>${r.action}</strong> on <code>${r.strippedname}</code> → 
+                <em>${r.status}</em>${r.error_msg ? ` (${r.error_msg})` : ""}</p>
+            `).join("");
+        }
+
+        init();
+    </script>
+</body>
+</html>
