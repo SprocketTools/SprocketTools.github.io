@@ -16950,16 +16950,6 @@
         "type": "decal"
     },
     {
-        "name": "regio esercito plate",
-        "tags": "italian, flag, weathered",
-        "strippedname": "regio_esercito_plate.png",
-        "approved": "True",
-        "ownername": "randomitaliano",
-        "ownerid": "1022554155191107654",
-        "category": "Historical Insignia",
-        "type": "decal"
-    },
-    {
         "name": "usque ad finem",
         "tags": "latin, inscription",
         "strippedname": "usque_ad_finem.png",
@@ -17007,6 +16997,16 @@
         "ownername": "thewonderwaffle",
         "ownerid": "712509599135301673",
         "category": "Fictional Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "regio esercito plate",
+        "tags": "plate, italian, ww2",
+        "strippedname": "regio_esercito_plate.png",
+        "approved": "True",
+        "ownername": "randomitaliano",
+        "ownerid": "1022554155191107654",
+        "category": "Historical Insignia",
         "type": "decal"
     },
     {
@@ -17206,6 +17206,16 @@
         "approved": "True",
         "ownername": "thewonderwaffle",
         "ownerid": "712509599135301673",
+        "category": "Fictional Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "1st daisch armoured division",
+        "tags": "1st, daisch, armoured",
+        "strippedname": "1st_daisch_armoured_division.png",
+        "approved": "True",
+        "ownername": "valer25",
+        "ownerid": "1349136271695679582",
         "category": "Fictional Insignia",
         "type": "decal"
     }
