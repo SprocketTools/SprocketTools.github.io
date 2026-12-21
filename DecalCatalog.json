@@ -17228,5 +17228,55 @@
         "ownerid": "1349136271695679582",
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "grizzly bear ",
+        "tags": "usa, identification, marking",
+        "strippedname": "grizzly_bear_.png",
+        "approved": "True",
+        "ownername": "furilaxx",
+        "ownerid": "516593731668017152",
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "us markings dark 2",
+        "tags": "usa, identification, marking",
+        "strippedname": "us_markings_dark_2.png",
+        "approved": "True",
+        "ownername": "furilaxx",
+        "ownerid": "516593731668017152",
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "us markings dark",
+        "tags": "usa, identification, marking",
+        "strippedname": "us_markings_dark.png",
+        "approved": "True",
+        "ownername": "furilaxx",
+        "ownerid": "516593731668017152",
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "us registration number dark",
+        "tags": "usa, identification, marking",
+        "strippedname": "us_registration_number_dark.png",
+        "approved": "True",
+        "ownername": "furilaxx",
+        "ownerid": "516593731668017152",
+        "category": "Inscriptions",
+        "type": "decal"
+    },
+    {
+        "name": "polar corps usa",
+        "tags": "usa, identification, marking",
+        "strippedname": "polar_corps_usa.png",
+        "approved": "True",
+        "ownername": "furilaxx",
+        "ownerid": "516593731668017152",
+        "category": "Inscriptions",
+        "type": "decal"
     }
 ]
