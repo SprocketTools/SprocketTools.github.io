@@ -17278,5 +17278,15 @@
         "ownerid": "516593731668017152",
         "category": "Inscriptions",
         "type": "decal"
+    },
+    {
+        "name": "ustran armored forces insignia (1984 - 2004)",
+        "tags": "urtia, ustra",
+        "strippedname": "ustran_armored_forces_insignia_(1984_-_2004).png",
+        "approved": "True",
+        "ownername": "towerguns",
+        "ownerid": "1116756789489320067",
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
