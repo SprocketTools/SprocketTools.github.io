@@ -17288,5 +17288,15 @@
         "ownerid": "1116756789489320067",
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "field telephone label",
+        "tags": "telephone, field telephone",
+        "strippedname": "field_telephone_label.png",
+        "approved": "True",
+        "ownername": "botstowo",
+        "ownerid": "191691254466084865",
+        "category": "Labels",
+        "type": "decal"
     }
 ]
