@@ -17298,5 +17298,15 @@
         "ownerid": "191691254466084865",
         "category": "Labels",
         "type": "decal"
+    },
+    {
+        "name": "antifreeze sign",
+        "tags": "sign, CI",
+        "strippedname": "antifreeze_sign.png",
+        "approved": "True",
+        "ownername": "nebula_the_proto",
+        "ownerid": "1058666436748386334",
+        "category": "Miscellaneous",
+        "type": "decal"
     }
 ]
