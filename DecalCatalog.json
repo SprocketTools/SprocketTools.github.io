@@ -17318,5 +17318,15 @@
         "ownerid": "906884225570046012",
         "category": "Inscriptions",
         "type": "decal"
+    },
+    {
+        "name": "uat logo",
+        "tags": "ustra, urtia",
+        "strippedname": "uat_logo.png",
+        "approved": "True",
+        "ownername": "towerguns",
+        "ownerid": "1116756789489320067",
+        "category": "Labels",
+        "type": "decal"
     }
 ]
