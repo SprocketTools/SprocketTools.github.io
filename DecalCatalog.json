@@ -17308,5 +17308,15 @@
         "ownerid": "1058666436748386334",
         "category": "Miscellaneous",
         "type": "decal"
+    },
+    {
+        "name": "gittan",
+        "tags": "swedish, yellow",
+        "strippedname": "gittan.png",
+        "approved": "True",
+        "ownername": "guttelongballe",
+        "ownerid": "906884225570046012",
+        "category": "Inscriptions",
+        "type": "decal"
     }
 ]
