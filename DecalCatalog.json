@@ -17328,5 +17328,15 @@
         "ownerid": "1116756789489320067",
         "category": "Labels",
         "type": "decal"
+    },
+    {
+        "name": "armeeveverband frieseuropa",
+        "tags": "german, althistory",
+        "strippedname": "armeeveverband_frieseuropa.png",
+        "approved": "True",
+        "ownername": "turmsovodpivovarovich",
+        "ownerid": "1426205574932201542",
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
