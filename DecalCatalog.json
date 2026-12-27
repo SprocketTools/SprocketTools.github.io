@@ -17338,5 +17338,15 @@
         "ownerid": "1426205574932201542",
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "bison division",
+        "tags": "soviet, division, white",
+        "strippedname": "bison_division.png",
+        "approved": "True",
+        "ownername": "gentlebeing",
+        "ownerid": "437324319102730263",
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
