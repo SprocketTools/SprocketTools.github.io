@@ -17348,5 +17348,15 @@
         "ownerid": "437324319102730263",
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "gary",
+        "tags": "gary, spongebob, snail",
+        "strippedname": "gary.png",
+        "approved": "True",
+        "ownername": "jaymentate",
+        "ownerid": "245704312783765504",
+        "category": "Memes",
+        "type": "decal"
     }
 ]
