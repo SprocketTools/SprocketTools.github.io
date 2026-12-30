@@ -17378,5 +17378,25 @@
         "ownerid": "692361603768778752",
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "almyran emblem",
+        "tags": "almyra, flag, emblem",
+        "strippedname": "almyran_emblem.png",
+        "approved": "True",
+        "ownername": "danyelpaladin123",
+        "ownerid": "288910405512724490",
+        "category": "Fictional Insignia",
+        "type": "decal"
+    },
+    {
+        "name": "almyraflag",
+        "tags": "almyra, flag, emblem",
+        "strippedname": "almyraflag.png",
+        "approved": "True",
+        "ownername": "danyelpaladin123",
+        "ownerid": "288910405512724490",
+        "category": "Fictional Insignia",
+        "type": "decal"
     }
 ]
