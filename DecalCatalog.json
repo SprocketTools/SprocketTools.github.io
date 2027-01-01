@@ -17398,5 +17398,75 @@
         "ownerid": "288910405512724490",
         "category": "Fictional Insignia",
         "type": "decal"
+    },
+    {
+        "name": "25w",
+        "tags": "swedish",
+        "strippedname": "25w.png",
+        "approved": "True",
+        "ownername": "maglas22",
+        "ownerid": "264367600283287552",
+        "category": "Miscellaneous",
+        "type": "decal"
+    },
+    {
+        "name": "all canvas",
+        "tags": "swedish",
+        "strippedname": "all_canvas.png",
+        "approved": "True",
+        "ownername": "maglas22",
+        "ownerid": "264367600283287552",
+        "category": "Miscellaneous",
+        "type": "decal"
+    },
+    {
+        "name": "dirt seam2",
+        "tags": "swedish",
+        "strippedname": "dirt_seam2.png",
+        "approved": "True",
+        "ownername": "maglas22",
+        "ownerid": "264367600283287552",
+        "category": "Miscellaneous",
+        "type": "decal"
+    },
+    {
+        "name": "dirt streaks2",
+        "tags": "swedish",
+        "strippedname": "dirt_streaks2.png",
+        "approved": "True",
+        "ownername": "maglas22",
+        "ownerid": "264367600283287552",
+        "category": "Miscellaneous",
+        "type": "decal"
+    },
+    {
+        "name": "mcover",
+        "tags": "swedish",
+        "strippedname": "mcover.png",
+        "approved": "True",
+        "ownername": "maglas22",
+        "ownerid": "264367600283287552",
+        "category": "Miscellaneous",
+        "type": "decal"
+    },
+    {
+        "name": "swedish flag",
+        "tags": "swedish",
+        "strippedname": "swedish_flag.png",
+        "approved": "True",
+        "ownername": "maglas22",
+        "ownerid": "264367600283287552",
+        "category": "Miscellaneous",
+        "type": "decal"
+    },
+    {
+        "name": "swedish 154",
+        "tags": "swedish",
+        "strippedname": "swedish_154.png",
+        "approved": "True",
+        "ownername": "maglas22",
+        "ownerid": "264367600283287552",
+        "category": "Miscellaneous",
+        "type": "decal"
     }
 ]
